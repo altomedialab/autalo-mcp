@@ -3,7 +3,7 @@
   "name": "com.autalo/car-rental",
   "description": "Live car rental prices from local companies in 9 countries, with deposit rules and booking links.",
   "title": "Autalo car rental",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "websiteUrl": "https://autalo.com/en/car-rental-mcp/",
   "icons": [
     {
