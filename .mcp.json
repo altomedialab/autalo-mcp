@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "autalo": {
+      "type": "http",
+      "url": "https://autalo.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.autalo/car-rental",
+  "description": "Live car rental prices from local companies in 9 countries, with deposit rules and booking links.",
+  "title": "Autalo car rental",
+  "version": "2.3.0",
+  "websiteUrl": "https://autalo.com/en/car-rental-mcp/",
+  "icons": [
+    {
+      "src": "https://autalo.com/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://autalo.com/mcp"
+    }
+  ]
+}
