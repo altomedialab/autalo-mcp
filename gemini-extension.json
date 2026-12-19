@@ -1,6 +1,6 @@
 {
   "name": "autalo-mcp",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "description": "Live car rental prices from local companies in 9 countries, with deposit rules and booking links.",
   "mcpServers": {
     "autalo": {
